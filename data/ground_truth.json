@@ -1,0 +1,1922 @@
+[
+  {
+    "pair_id": "pair_001",
+    "difficulty": "Easy",
+    "pair_number_within_level": 1,
+    "reference_file": "reference\\pair_001_easy_reference.png",
+    "search_file": "search\\pair_001_easy_search.png",
+    "seeds": {
+      "pair": 7729161386123977056,
+      "reference_sensor": 422556947430076950,
+      "search_sensor": 3840331916861024501,
+      "geometry": 3314954362953718196
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        698,
+        373,
+        997,
+        672
+      ],
+      "reference_bbox_in_search": [
+        697.7188740419687,
+        373.55472960557864,
+        997.0259733060949,
+        672.8618288697049
+      ],
+      "reference_center_in_search": [
+        847.3724236740318,
+        523.2082792376418
+      ],
+      "rotation_degrees": 0.0866472099144392,
+      "scale": 0.9995166831664604,
+      "translation_xy": [
+        0.07578127075966967,
+        0.19340324258636926
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 1.9460518103897364,
+      "pattern_collapse_threshold_nm": 1.3846606224404228,
+      "reference_dose": 4633.2465658932315,
+      "search_dose": 1947.799336896635,
+      "search_raster_drift_px": 0.1696237567366579,
+      "search_row_jitter_px": 0.02150717025040132,
+      "linewidth_cd_bias_nm": -0.9743837519897063,
+      "corner_rounding_px": 0.4714745222822461,
+      "beam_astigmatism_ratio": 0.9795675103622591,
+      "barrel_pincushion_distortion": -0.0005786406186802078,
+      "vignette_strength": 0.04978244773883564,
+      "gamma": 0.9978343278596561,
+      "charging_streaks_per_100_rows": 0.0016375058198507242,
+      "charging_streak_intensity": 0.18118312071602893,
+      "speckle_noise_sigma": 0.010695494313417132,
+      "salt_and_pepper_probability": 2.8800657617355287e-05,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.006492260414057177,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_002",
+    "difficulty": "Easy",
+    "pair_number_within_level": 2,
+    "reference_file": "reference\\pair_002_easy_reference.png",
+    "search_file": "search\\pair_002_easy_search.png",
+    "seeds": {
+      "pair": 6227046963605943682,
+      "reference_sensor": 7408648826646977653,
+      "search_sensor": 5829315025990400653,
+      "geometry": 7191645030236927049
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        169,
+        6,
+        379,
+        216
+      ],
+      "reference_bbox_in_search": [
+        169.68684354186155,
+        6.265422993020988,
+        379.7280090607449,
+        216.30658851190424
+      ],
+      "reference_center_in_search": [
+        274.70742630130326,
+        111.28600575246261
+      ],
+      "rotation_degrees": 0.052905745920863806,
+      "scale": 0.9992737435674167,
+      "translation_xy": [
+        0.18508707458927487,
+        0.21176044133846672
+      ],
+      "reference_crop_straddles_boundary": true
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 1.2333851717788988,
+      "pattern_collapse_threshold_nm": 2.2818106634139106,
+      "reference_dose": 4800.813005154376,
+      "search_dose": 1904.488283100556,
+      "search_raster_drift_px": 0.06865741076195796,
+      "search_row_jitter_px": 0.020952704554960042,
+      "linewidth_cd_bias_nm": 0.5045409687992128,
+      "corner_rounding_px": 0.11010388964096152,
+      "beam_astigmatism_ratio": 0.9849135493438028,
+      "barrel_pincushion_distortion": 0.007911545936520591,
+      "vignette_strength": 0.025351146002564565,
+      "gamma": 0.9677840654313732,
+      "charging_streaks_per_100_rows": 0.017359360584538214,
+      "charging_streak_intensity": 0.12372731279193604,
+      "speckle_noise_sigma": 0.012359812770817007,
+      "salt_and_pepper_probability": 0.0009190679899027367,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.04360542115234051,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_003",
+    "difficulty": "Easy",
+    "pair_number_within_level": 3,
+    "reference_file": "reference\\pair_003_easy_reference.png",
+    "search_file": "search\\pair_003_easy_search.png",
+    "seeds": {
+      "pair": 4190959589450486,
+      "reference_sensor": 3101151009958414407,
+      "search_sensor": 5336813905149421481,
+      "geometry": 2472139282521289841
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        734,
+        609,
+        956,
+        831
+      ],
+      "reference_bbox_in_search": [
+        734.0294901794962,
+        609.1861636808512,
+        956.2267786533231,
+        831.3834521546783
+      ],
+      "reference_center_in_search": [
+        845.1281344164097,
+        720.2848079177647
+      ],
+      "rotation_degrees": -0.007532456505669444,
+      "scale": 1.0007571297639042,
+      "translation_xy": [
+        -0.1624611666494979,
+        0.16331866226571617
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 2.1207168702882635,
+      "pattern_collapse_threshold_nm": 2.106301867338816,
+      "reference_dose": 4526.402197161818,
+      "search_dose": 1875.174836108167,
+      "search_raster_drift_px": 0.10525001394907166,
+      "search_row_jitter_px": 0.13307571589709558,
+      "linewidth_cd_bias_nm": 0.19041596898202084,
+      "corner_rounding_px": 0.22908539496060099,
+      "beam_astigmatism_ratio": 1.0180444140825402,
+      "barrel_pincushion_distortion": -0.004870544980203757,
+      "vignette_strength": 0.03279952167258555,
+      "gamma": 1.0131968120405548,
+      "charging_streaks_per_100_rows": 0.007853248575430653,
+      "charging_streak_intensity": 0.0744452834184257,
+      "speckle_noise_sigma": 0.02343880852943403,
+      "salt_and_pepper_probability": 0.0003210995846502601,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.01560972285620556,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_004",
+    "difficulty": "Easy",
+    "pair_number_within_level": 4,
+    "reference_file": "reference\\pair_004_easy_reference.png",
+    "search_file": "search\\pair_004_easy_search.png",
+    "seeds": {
+      "pair": 8925157912659409104,
+      "reference_sensor": 5385913268183336519,
+      "search_sensor": 4979057773742082804,
+      "geometry": 6515006374875585499
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        441,
+        323,
+        673,
+        555
+      ],
+      "reference_bbox_in_search": [
+        440.9344975298958,
+        322.78128446184456,
+        673.2772543224771,
+        555.1240412544258
+      ],
+      "reference_center_in_search": [
+        557.1058759261864,
+        438.9526628581352
+      ],
+      "rotation_degrees": 0.08772523125990372,
+      "scale": 0.9999475587989681,
+      "translation_xy": [
+        0.016332388329236336,
+        -0.13861400517118994
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 1.9172309227878774,
+      "pattern_collapse_threshold_nm": 2.758439581253687,
+      "reference_dose": 4502.250111062069,
+      "search_dose": 1948.8321618533303,
+      "search_raster_drift_px": 0.10296420697967777,
+      "search_row_jitter_px": 0.05685508727065215,
+      "linewidth_cd_bias_nm": -0.35593156266410975,
+      "corner_rounding_px": 0.49768555885342725,
+      "beam_astigmatism_ratio": 0.9822810949903233,
+      "barrel_pincushion_distortion": -0.0036059752342367316,
+      "vignette_strength": 0.0448497775477121,
+      "gamma": 0.9585865518421454,
+      "charging_streaks_per_100_rows": 0.0188492930269824,
+      "charging_streak_intensity": 0.1269564786794962,
+      "speckle_noise_sigma": 0.02915675819914953,
+      "salt_and_pepper_probability": 1.1436821524418384e-05,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.03404583468716147,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_005",
+    "difficulty": "Easy",
+    "pair_number_within_level": 5,
+    "reference_file": "reference\\pair_005_easy_reference.png",
+    "search_file": "search\\pair_005_easy_search.png",
+    "seeds": {
+      "pair": 3287118894778801947,
+      "reference_sensor": 6324330952679552895,
+      "search_sensor": 589457391717259366,
+      "geometry": 4846963456903273567
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        29,
+        16,
+        248,
+        235
+      ],
+      "reference_bbox_in_search": [
+        28.93910601301802,
+        15.76794968434676,
+        247.9711864495005,
+        234.80003012082923
+      ],
+      "reference_center_in_search": [
+        138.45514623125925,
+        125.28398990258799
+      ],
+      "rotation_degrees": 0.0023124362291386535,
+      "scale": 1.0001061229168606,
+      "translation_xy": [
+        -0.021639791771761674,
+        -0.16174905998964623
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 1.2071879091685023,
+      "pattern_collapse_threshold_nm": 2.447545011535779,
+      "reference_dose": 4723.91627670545,
+      "search_dose": 1863.0392882830333,
+      "search_raster_drift_px": 0.07516320383966364,
+      "search_row_jitter_px": 0.12894963656457153,
+      "linewidth_cd_bias_nm": 0.6987847611637681,
+      "corner_rounding_px": 0.38865970689121593,
+      "beam_astigmatism_ratio": 0.9794715496046333,
+      "barrel_pincushion_distortion": -0.00824315955004494,
+      "vignette_strength": 0.004631489983535991,
+      "gamma": 0.9814956874853027,
+      "charging_streaks_per_100_rows": 0.010314859399602588,
+      "charging_streak_intensity": 0.18328272345145077,
+      "speckle_noise_sigma": 0.02145752357084116,
+      "salt_and_pepper_probability": 0.0006117296132858732,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.0444827915097285,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_006",
+    "difficulty": "Easy",
+    "pair_number_within_level": 6,
+    "reference_file": "reference\\pair_006_easy_reference.png",
+    "search_file": "search\\pair_006_easy_search.png",
+    "seeds": {
+      "pair": 7876861413509086955,
+      "reference_sensor": 3772544569985309030,
+      "search_sensor": 1330414369055886312,
+      "geometry": 1798338335101681152
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        556,
+        335,
+        789,
+        568
+      ],
+      "reference_bbox_in_search": [
+        555.7933243980256,
+        335.1441546941537,
+        788.9127830202042,
+        568.2636133163323
+      ],
+      "reference_center_in_search": [
+        672.3530537091149,
+        451.703884005243
+      ],
+      "rotation_degrees": -0.008140883796035309,
+      "scale": 1.0003705701687797,
+      "translation_xy": [
+        -0.20423056499672304,
+        0.24626074159917238
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 2.461706877132407,
+      "pattern_collapse_threshold_nm": 2.833102521842884,
+      "reference_dose": 4526.232015177978,
+      "search_dose": 1982.8651828958775,
+      "search_raster_drift_px": 0.14221943374466808,
+      "search_row_jitter_px": 0.14536853580546766,
+      "linewidth_cd_bias_nm": -0.2811066324529714,
+      "corner_rounding_px": 0.18051872691071624,
+      "beam_astigmatism_ratio": 1.022512565720531,
+      "barrel_pincushion_distortion": -0.0052869419841698575,
+      "vignette_strength": 0.046671360229389475,
+      "gamma": 1.0221896864068376,
+      "charging_streaks_per_100_rows": 0.004651606010736107,
+      "charging_streak_intensity": 0.15581163017464075,
+      "speckle_noise_sigma": 0.006099389784536712,
+      "salt_and_pepper_probability": 0.000518426823531169,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.045743879140372146,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_007",
+    "difficulty": "Easy",
+    "pair_number_within_level": 7,
+    "reference_file": "reference\\pair_007_easy_reference.png",
+    "search_file": "search\\pair_007_easy_search.png",
+    "seeds": {
+      "pair": 5570032614937895674,
+      "reference_sensor": 8170462845219518297,
+      "search_sensor": 7250820303139554047,
+      "geometry": 502285069119987328
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        506,
+        329,
+        806,
+        629
+      ],
+      "reference_bbox_in_search": [
+        506.10727371657134,
+        328.8057572863141,
+        806.5952328836315,
+        629.2937164533744
+      ],
+      "reference_center_in_search": [
+        656.3512533001015,
+        479.0497368698442
+      ],
+      "rotation_degrees": -0.036004209850125785,
+      "scale": 1.0009977092745048,
+      "translation_xy": [
+        0.20803761636673523,
+        0.16862731905347644
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 1.8485941945692972,
+      "pattern_collapse_threshold_nm": 1.1109899615126446,
+      "reference_dose": 4694.707385836333,
+      "search_dose": 1759.929563006033,
+      "search_raster_drift_px": 0.16833883569123112,
+      "search_row_jitter_px": 0.0846195292922608,
+      "linewidth_cd_bias_nm": -0.055659384030169345,
+      "corner_rounding_px": 0.28202568810647,
+      "beam_astigmatism_ratio": 0.9731847971512344,
+      "barrel_pincushion_distortion": -0.001773172079968131,
+      "vignette_strength": 0.010086872500689077,
+      "gamma": 0.9561373126778578,
+      "charging_streaks_per_100_rows": 0.0006269117619535148,
+      "charging_streak_intensity": 0.06555440360713193,
+      "speckle_noise_sigma": 0.009471988791792308,
+      "salt_and_pepper_probability": 0.00046870413776237574,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.027551278017331718,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_008",
+    "difficulty": "Easy",
+    "pair_number_within_level": 8,
+    "reference_file": "reference\\pair_008_easy_reference.png",
+    "search_file": "search\\pair_008_easy_search.png",
+    "seeds": {
+      "pair": 1387972069378514350,
+      "reference_sensor": 4383052086496643156,
+      "search_sensor": 4846988305879192414,
+      "geometry": 7397820479731621891
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        355,
+        290,
+        624,
+        559
+      ],
+      "reference_bbox_in_search": [
+        354.7380048364401,
+        289.7079517654902,
+        624.4277034489057,
+        559.3976503779559
+      ],
+      "reference_center_in_search": [
+        489.5828541426729,
+        424.552801071723
+      ],
+      "rotation_degrees": 0.09248787986840465,
+      "scale": 1.0009494894458217,
+      "translation_xy": [
+        -0.028845253973648843,
+        0.1400724736911304
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 1.8734129552098997,
+      "pattern_collapse_threshold_nm": 2.7941314095417504,
+      "reference_dose": 4761.0105547535695,
+      "search_dose": 1846.4943671949293,
+      "search_raster_drift_px": 0.00404271758008049,
+      "search_row_jitter_px": 0.10512245382979007,
+      "linewidth_cd_bias_nm": -0.8738445700554225,
+      "corner_rounding_px": 0.36665834248438983,
+      "beam_astigmatism_ratio": 1.0175975700088533,
+      "barrel_pincushion_distortion": -0.0011633930872738535,
+      "vignette_strength": 0.021063120320712926,
+      "gamma": 1.049958500984471,
+      "charging_streaks_per_100_rows": 0.00844763338531458,
+      "charging_streak_intensity": 0.06075462485450507,
+      "speckle_noise_sigma": 0.02782079971524675,
+      "salt_and_pepper_probability": 0.0008025702909392412,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.021393687523711444,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_009",
+    "difficulty": "Easy",
+    "pair_number_within_level": 9,
+    "reference_file": "reference\\pair_009_easy_reference.png",
+    "search_file": "search\\pair_009_easy_search.png",
+    "seeds": {
+      "pair": 5292881317937229327,
+      "reference_sensor": 5072122869383677016,
+      "search_sensor": 5938034338837222672,
+      "geometry": 957072692804357187
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        37,
+        648,
+        275,
+        886
+      ],
+      "reference_bbox_in_search": [
+        37.09775153679887,
+        648.1863520760697,
+        275.4671087553379,
+        886.555709294609
+      ],
+      "reference_center_in_search": [
+        156.28243014606838,
+        767.3710306853393
+      ],
+      "rotation_degrees": -0.07083335174394499,
+      "scale": 1.0003160199351442,
+      "translation_xy": [
+        0.05991236937309169,
+        -0.1380947893826464
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 2.2227195425183757,
+      "pattern_collapse_threshold_nm": 1.8896302491832475,
+      "reference_dose": 4656.659877410887,
+      "search_dose": 1942.5306262111553,
+      "search_raster_drift_px": 0.19322204252796743,
+      "search_row_jitter_px": 0.09725979808122431,
+      "linewidth_cd_bias_nm": 0.17692448528544968,
+      "corner_rounding_px": 0.4232029043379194,
+      "beam_astigmatism_ratio": 0.9939424793304675,
+      "barrel_pincushion_distortion": -0.003688391077198476,
+      "vignette_strength": 0.02042385066444857,
+      "gamma": 0.9576433794221089,
+      "charging_streaks_per_100_rows": 0.006055985007259955,
+      "charging_streak_intensity": 0.06549533841171039,
+      "speckle_noise_sigma": 0.007775334522190494,
+      "salt_and_pepper_probability": 0.00011575422678186731,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.021527845530751245,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_010",
+    "difficulty": "Easy",
+    "pair_number_within_level": 10,
+    "reference_file": "reference\\pair_010_easy_reference.png",
+    "search_file": "search\\pair_010_easy_search.png",
+    "seeds": {
+      "pair": 5012102978530304550,
+      "reference_sensor": 1742560475479631325,
+      "search_sensor": 4889938052246922828,
+      "geometry": 127811040504264785
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        687,
+        209,
+        941,
+        463
+      ],
+      "reference_bbox_in_search": [
+        687.2798768329798,
+        208.76347380665456,
+        941.3809441925731,
+        462.8645411662479
+      ],
+      "reference_center_in_search": [
+        814.3304105127764,
+        335.8140074864512
+      ],
+      "rotation_degrees": 0.013160964057531754,
+      "scale": 1.0001681885897,
+      "translation_xy": [
+        0.23996088106345675,
+        -0.2307514706892706
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.01,
+      "beam_spot_size_nm": 2.280589353692176,
+      "pattern_collapse_threshold_nm": 1.1573278239267262,
+      "reference_dose": 4952.625957014058,
+      "search_dose": 1986.2795810485002,
+      "search_raster_drift_px": 0.15184733501085143,
+      "search_row_jitter_px": 0.035868974097456145,
+      "linewidth_cd_bias_nm": -0.4431590301067687,
+      "corner_rounding_px": 0.001564457968097288,
+      "beam_astigmatism_ratio": 1.0030439726024687,
+      "barrel_pincushion_distortion": 0.004645784096009908,
+      "vignette_strength": 0.042127943683030834,
+      "gamma": 0.9560610030548842,
+      "charging_streaks_per_100_rows": 0.012623313144278248,
+      "charging_streak_intensity": 0.0493182590910803,
+      "speckle_noise_sigma": 0.0032304340986051127,
+      "salt_and_pepper_probability": 0.00025284568217443816,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.03751459463234291,
+      "level": 1,
+      "difficulty": "Easy"
+    },
+    "target_overall_noise_strength": 0.01
+  },
+  {
+    "pair_id": "pair_011",
+    "difficulty": "Medium",
+    "pair_number_within_level": 1,
+    "reference_file": "reference\\pair_011_medium_reference.png",
+    "search_file": "search\\pair_011_medium_search.png",
+    "seeds": {
+      "pair": 7558834684508738336,
+      "reference_sensor": 2166567133478445831,
+      "search_sensor": 878286260846125550,
+      "geometry": 971542604005257809
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        210,
+        256,
+        411,
+        457
+      ],
+      "reference_bbox_in_search": [
+        207.14505463800884,
+        251.20289121186502,
+        411.15307993509316,
+        455.2109165089493
+      ],
+      "reference_center_in_search": [
+        309.14906728655103,
+        353.2069038604072
+      ],
+      "rotation_degrees": 0.4546171051691802,
+      "scale": 1.0070069206996346,
+      "translation_xy": [
+        -1.1751970288776619,
+        -0.7855146374997057
+      ],
+      "reference_crop_straddles_boundary": true
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 5.78937050403885,
+      "pattern_collapse_threshold_nm": 4.949097113858008,
+      "reference_dose": 4411.320986941524,
+      "search_dose": 1630.8864119657578,
+      "search_raster_drift_px": 0.6934852440711027,
+      "search_row_jitter_px": 0.11609251719686625,
+      "linewidth_cd_bias_nm": -0.8408646093958505,
+      "corner_rounding_px": 0.3229470518742587,
+      "beam_astigmatism_ratio": 1.070266548066826,
+      "barrel_pincushion_distortion": 0.016277857711856074,
+      "vignette_strength": 0.0460179471752212,
+      "gamma": 1.0147981129487378,
+      "charging_streaks_per_100_rows": 0.03863205483271817,
+      "charging_streak_intensity": 0.1914838602486051,
+      "speckle_noise_sigma": 0.04490217731031282,
+      "salt_and_pepper_probability": 0.00043532816697412915,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.056512537939893914,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_012",
+    "difficulty": "Medium",
+    "pair_number_within_level": 2,
+    "reference_file": "reference\\pair_012_medium_reference.png",
+    "search_file": "search\\pair_012_medium_search.png",
+    "seeds": {
+      "pair": 8261605227468069768,
+      "reference_sensor": 3011766512649737451,
+      "search_sensor": 6514217294017357868,
+      "geometry": 5009513032411841353
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        311,
+        678,
+        566,
+        933
+      ],
+      "reference_bbox_in_search": [
+        312.37846624952266,
+        677.6054066433782,
+        569.1466131932367,
+        934.373553587092
+      ],
+      "reference_center_in_search": [
+        440.76253972137965,
+        805.9894801152351
+      ],
+      "rotation_degrees": -0.18515735222358887,
+      "scale": 1.0036956079807275,
+      "translation_xy": [
+        1.495128096763389,
+        -0.8376282969169276
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 2.348367937082149,
+      "pattern_collapse_threshold_nm": 3.6635268166432082,
+      "reference_dose": 3980.108651045557,
+      "search_dose": 1690.7951961058443,
+      "search_raster_drift_px": 0.5814696029615571,
+      "search_row_jitter_px": 0.3837046766423897,
+      "linewidth_cd_bias_nm": -1.500711585289861,
+      "corner_rounding_px": 0.9711892195586194,
+      "beam_astigmatism_ratio": 0.9635042560001765,
+      "barrel_pincushion_distortion": -0.024904625943872123,
+      "vignette_strength": 0.09244961178086214,
+      "gamma": 1.1010163643556312,
+      "charging_streaks_per_100_rows": 0.037868528489862205,
+      "charging_streak_intensity": 0.10005746455722711,
+      "speckle_noise_sigma": 0.06666295778692771,
+      "salt_and_pepper_probability": 0.0021482460919894633,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.037618884375149673,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_013",
+    "difficulty": "Medium",
+    "pair_number_within_level": 3,
+    "reference_file": "reference\\pair_013_medium_reference.png",
+    "search_file": "search\\pair_013_medium_search.png",
+    "seeds": {
+      "pair": 4286714215932273342,
+      "reference_sensor": 467413463257717497,
+      "search_sensor": 2844007337928957889,
+      "geometry": 932275417993010102
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        408,
+        494,
+        697,
+        783
+      ],
+      "reference_bbox_in_search": [
+        405.1517263292667,
+        493.14505536665007,
+        699.7137671543825,
+        787.7070961917658
+      ],
+      "reference_center_in_search": [
+        552.4327467418245,
+        640.426075779208
+      ],
+      "rotation_degrees": 0.616807483534103,
+      "scale": 1.008448191804428,
+      "translation_xy": [
+        0.997081869132034,
+        0.18452844995270334
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 5.438711528721714,
+      "pattern_collapse_threshold_nm": 5.963118202016938,
+      "reference_dose": 4109.265230358675,
+      "search_dose": 1384.5000031623572,
+      "search_raster_drift_px": 0.272958011127095,
+      "search_row_jitter_px": 0.10783639302494907,
+      "linewidth_cd_bias_nm": 1.8461744583063537,
+      "corner_rounding_px": 0.9206671597278651,
+      "beam_astigmatism_ratio": 1.0705739178596754,
+      "barrel_pincushion_distortion": -0.02100233626315018,
+      "vignette_strength": 0.11732697365396808,
+      "gamma": 0.9413577636626526,
+      "charging_streaks_per_100_rows": 0.031785989847878726,
+      "charging_streak_intensity": 0.13389066253394383,
+      "speckle_noise_sigma": 0.03684217353206701,
+      "salt_and_pepper_probability": 0.002273438884906203,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.09782896409596988,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_014",
+    "difficulty": "Medium",
+    "pair_number_within_level": 4,
+    "reference_file": "reference\\pair_014_medium_reference.png",
+    "search_file": "search\\pair_014_medium_search.png",
+    "seeds": {
+      "pair": 3640888401952237338,
+      "reference_sensor": 2687383907256732116,
+      "search_sensor": 5088933191646549968,
+      "geometry": 1313993007164047547
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        207,
+        281,
+        398,
+        472
+      ],
+      "reference_bbox_in_search": [
+        208.88851300905944,
+        282.7605468267463,
+        399.0580273572849,
+        472.9300611749717
+      ],
+      "reference_center_in_search": [
+        303.9732701831722,
+        377.84530400085896
+      ],
+      "rotation_degrees": 0.27061000795455736,
+      "scale": 0.9909825321135253,
+      "translation_xy": [
+        -0.8810411125185924,
+        1.1568403354119674
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 5.188172737977588,
+      "pattern_collapse_threshold_nm": 5.0865543101675,
+      "reference_dose": 3526.077532865378,
+      "search_dose": 1649.53846227739,
+      "search_raster_drift_px": 0.3719711792561228,
+      "search_row_jitter_px": 0.16907069991314283,
+      "linewidth_cd_bias_nm": -1.197596809114795,
+      "corner_rounding_px": 1.0288855578938525,
+      "beam_astigmatism_ratio": 0.9338340559000089,
+      "barrel_pincushion_distortion": -0.014644905728318058,
+      "vignette_strength": 0.0721225930125209,
+      "gamma": 0.9309569685368281,
+      "charging_streaks_per_100_rows": 0.025572909031259076,
+      "charging_streak_intensity": 0.31446099623263596,
+      "speckle_noise_sigma": 0.06229015601752633,
+      "salt_and_pepper_probability": 0.0010464911303551014,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.047989950074995964,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_015",
+    "difficulty": "Medium",
+    "pair_number_within_level": 5,
+    "reference_file": "reference\\pair_015_medium_reference.png",
+    "search_file": "search\\pair_015_medium_search.png",
+    "seeds": {
+      "pair": 372916701726648024,
+      "reference_sensor": 8298963693280455132,
+      "search_sensor": 526041210916867395,
+      "geometry": 4903920878509254971
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        170,
+        506,
+        384,
+        720
+      ],
+      "reference_bbox_in_search": [
+        171.79607396594852,
+        506.51936512614,
+        385.1654907038212,
+        719.8887818640128
+      ],
+      "reference_center_in_search": [
+        278.48078233488485,
+        613.2040734950764
+      ],
+      "rotation_degrees": -0.2843586147056246,
+      "scale": 0.9921415954374129,
+      "translation_xy": [
+        -0.829302270303704,
+        0.0018053368181267793
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 4.505713614534627,
+      "pattern_collapse_threshold_nm": 4.966986006058088,
+      "reference_dose": 3540.2321942594663,
+      "search_dose": 1418.0168246766339,
+      "search_raster_drift_px": 0.42190324907051696,
+      "search_row_jitter_px": 0.3815689839337352,
+      "linewidth_cd_bias_nm": 0.5079869418607039,
+      "corner_rounding_px": 0.7474115749830795,
+      "beam_astigmatism_ratio": 0.9869630990624291,
+      "barrel_pincushion_distortion": -0.0004275146501565123,
+      "vignette_strength": 0.023544082907181234,
+      "gamma": 1.0101774307910243,
+      "charging_streaks_per_100_rows": 0.019659544954221227,
+      "charging_streak_intensity": 0.4366660949232154,
+      "speckle_noise_sigma": 0.06478361564186924,
+      "salt_and_pepper_probability": 0.0018289389813194341,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.10165705556847038,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_016",
+    "difficulty": "Medium",
+    "pair_number_within_level": 6,
+    "reference_file": "reference\\pair_016_medium_reference.png",
+    "search_file": "search\\pair_016_medium_search.png",
+    "seeds": {
+      "pair": 1081568422856279285,
+      "reference_sensor": 4048128467639080522,
+      "search_sensor": 1183447271006725659,
+      "geometry": 7630273454884659525
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        444,
+        706,
+        735,
+        997
+      ],
+      "reference_bbox_in_search": [
+        439.79996670454267,
+        706.7608931292731,
+        733.5377021455794,
+        1000.4986285703098
+      ],
+      "reference_center_in_search": [
+        586.668834425061,
+        853.6297608497914
+      ],
+      "rotation_degrees": 0.534880837966364,
+      "scale": 1.0001152335475372,
+      "translation_xy": [
+        0.4487884905282127,
+        1.2642652790548774
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 4.592285500630992,
+      "pattern_collapse_threshold_nm": 3.7371914903851122,
+      "reference_dose": 4267.081880023652,
+      "search_dose": 1466.6163450784607,
+      "search_raster_drift_px": 0.5056361353079271,
+      "search_row_jitter_px": 0.1589489581544323,
+      "linewidth_cd_bias_nm": -0.1118180162603104,
+      "corner_rounding_px": 0.7280275416215015,
+      "beam_astigmatism_ratio": 0.9992187269675622,
+      "barrel_pincushion_distortion": 0.011201624327002786,
+      "vignette_strength": 0.05730137012459775,
+      "gamma": 0.9372776838055319,
+      "charging_streaks_per_100_rows": 0.024204762387002546,
+      "charging_streak_intensity": 0.3943388068627419,
+      "speckle_noise_sigma": 0.04659420148019952,
+      "salt_and_pepper_probability": 0.0017878768982927255,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.04692172464747263,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_017",
+    "difficulty": "Medium",
+    "pair_number_within_level": 7,
+    "reference_file": "reference\\pair_017_medium_reference.png",
+    "search_file": "search\\pair_017_medium_search.png",
+    "seeds": {
+      "pair": 8271388251934447032,
+      "reference_sensor": 2404350164823720620,
+      "search_sensor": 6048169369557562096,
+      "geometry": 935101524416504781
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        139,
+        491,
+        373,
+        725
+      ],
+      "reference_bbox_in_search": [
+        139.14009391859196,
+        493.81597687922414,
+        376.0442312031767,
+        730.7201141638092
+      ],
+      "reference_center_in_search": [
+        257.59216256088433,
+        612.2680455215167
+      ],
+      "rotation_degrees": -0.7142217160586509,
+      "scale": 1.0000230534148455,
+      "translation_xy": [
+        0.22635211102004416,
+        1.2386285613914092
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 3.255148603196794,
+      "pattern_collapse_threshold_nm": 3.979943702534931,
+      "reference_dose": 4283.546066287883,
+      "search_dose": 1118.6176384133232,
+      "search_raster_drift_px": 0.6362398087799448,
+      "search_row_jitter_px": 0.11008860005696047,
+      "linewidth_cd_bias_nm": 1.9916532424882485,
+      "corner_rounding_px": 0.48705685273731875,
+      "beam_astigmatism_ratio": 1.0854498450086214,
+      "barrel_pincushion_distortion": -0.01444350274050345,
+      "vignette_strength": 0.10677459918320283,
+      "gamma": 0.9933604319485748,
+      "charging_streaks_per_100_rows": 0.01480633153126001,
+      "charging_streak_intensity": 0.3766404811289704,
+      "speckle_noise_sigma": 0.05298712364863742,
+      "salt_and_pepper_probability": 0.0025288270711714164,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.13646101916026687,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_018",
+    "difficulty": "Medium",
+    "pair_number_within_level": 8,
+    "reference_file": "reference\\pair_018_medium_reference.png",
+    "search_file": "search\\pair_018_medium_search.png",
+    "seeds": {
+      "pair": 6228362279878141145,
+      "reference_sensor": 4309358465995909300,
+      "search_sensor": 6299769238838098960,
+      "geometry": 1511066431928764678
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        160,
+        348,
+        373,
+        561
+      ],
+      "reference_bbox_in_search": [
+        156.90372543951003,
+        345.262249838512,
+        372.1981077831345,
+        560.5566321821365
+      ],
+      "reference_center_in_search": [
+        264.55091661132224,
+        452.90944101032426
+      ],
+      "rotation_degrees": 0.2167771136000355,
+      "scale": 1.006969122520755,
+      "translation_xy": [
+        -0.4983995966980488,
+        -0.3895817624519178
+      ],
+      "reference_crop_straddles_boundary": true
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 3.758428950024944,
+      "pattern_collapse_threshold_nm": 5.222130740440994,
+      "reference_dose": 4204.556905775284,
+      "search_dose": 1128.4351043772426,
+      "search_raster_drift_px": 0.5688750749055471,
+      "search_row_jitter_px": 0.2220110768843239,
+      "linewidth_cd_bias_nm": 0.5419443341377157,
+      "corner_rounding_px": 0.4376737248391044,
+      "beam_astigmatism_ratio": 1.0473041151333695,
+      "barrel_pincushion_distortion": -0.019027208720259998,
+      "vignette_strength": 0.09600869380363161,
+      "gamma": 1.0668240915186051,
+      "charging_streaks_per_100_rows": 0.03475814963958947,
+      "charging_streak_intensity": 0.22488131485954452,
+      "speckle_noise_sigma": 0.0784644772635337,
+      "salt_and_pepper_probability": 0.0015938410157868117,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.07432030913969899,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_019",
+    "difficulty": "Medium",
+    "pair_number_within_level": 9,
+    "reference_file": "reference\\pair_019_medium_reference.png",
+    "search_file": "search\\pair_019_medium_search.png",
+    "seeds": {
+      "pair": 6943558711481469599,
+      "reference_sensor": 5227162091763784022,
+      "search_sensor": 8428981234284664218,
+      "geometry": 2741865962119357506
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        665,
+        253,
+        959,
+        547
+      ],
+      "reference_bbox_in_search": [
+        664.1078444729603,
+        252.06977451192418,
+        958.7441494064703,
+        546.7060794454343
+      ],
+      "reference_center_in_search": [
+        811.4259969397153,
+        399.3879269786792
+      ],
+      "rotation_degrees": -0.14380811784758918,
+      "scale": 0.9996583861913234,
+      "translation_xy": [
+        -0.21661277367755805,
+        0.13770594067794173
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 5.804578710407274,
+      "pattern_collapse_threshold_nm": 4.674403164335336,
+      "reference_dose": 3630.688841829874,
+      "search_dose": 1221.5071109622563,
+      "search_raster_drift_px": 0.6339618201501652,
+      "search_row_jitter_px": 0.30825353911767683,
+      "linewidth_cd_bias_nm": 0.04643103155428285,
+      "corner_rounding_px": 1.1991799646821806,
+      "beam_astigmatism_ratio": 1.0098728431081927,
+      "barrel_pincushion_distortion": -0.0031156946591218634,
+      "vignette_strength": 0.06032488523037076,
+      "gamma": 1.124723773435447,
+      "charging_streaks_per_100_rows": 0.04821439790322663,
+      "charging_streak_intensity": 0.4520600181910186,
+      "speckle_noise_sigma": 0.07122637008649157,
+      "salt_and_pepper_probability": 0.002625247620866648,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.13988790473493262,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_020",
+    "difficulty": "Medium",
+    "pair_number_within_level": 10,
+    "reference_file": "reference\\pair_020_medium_reference.png",
+    "search_file": "search\\pair_020_medium_search.png",
+    "seeds": {
+      "pair": 754949901573521072,
+      "reference_sensor": 3389554623169197180,
+      "search_sensor": 2384887002863378528,
+      "geometry": 4516120760731079408
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        22,
+        212,
+        297,
+        487
+      ],
+      "reference_bbox_in_search": [
+        20.411064249511,
+        211.95223825083673,
+        295.75088830799666,
+        487.2920623093224
+      ],
+      "reference_center_in_search": [
+        158.08097627875384,
+        349.62215028007955
+      ],
+      "rotation_degrees": 0.04925193945702089,
+      "scale": 1.0003761616989766,
+      "translation_xy": [
+        -1.4202441712537426,
+        0.47089589039323876
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.04,
+      "beam_spot_size_nm": 5.4092134798971,
+      "pattern_collapse_threshold_nm": 3.9598293766162858,
+      "reference_dose": 4063.395946679736,
+      "search_dose": 1124.1635636682183,
+      "search_raster_drift_px": 0.20353342397495724,
+      "search_row_jitter_px": 0.1170547908514654,
+      "linewidth_cd_bias_nm": 0.16949212782135392,
+      "corner_rounding_px": 0.42098046380000187,
+      "beam_astigmatism_ratio": 1.063081888095447,
+      "barrel_pincushion_distortion": -0.01084190638176959,
+      "vignette_strength": 0.1055098475581955,
+      "gamma": 0.9691319853018486,
+      "charging_streaks_per_100_rows": 0.057125859804695235,
+      "charging_streak_intensity": 0.3234545361232818,
+      "speckle_noise_sigma": 0.06578263516933842,
+      "salt_and_pepper_probability": 0.0015741463609361746,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.14850671209050315,
+      "level": 2,
+      "difficulty": "Medium"
+    },
+    "target_overall_noise_strength": 0.04
+  },
+  {
+    "pair_id": "pair_021",
+    "difficulty": "High",
+    "pair_number_within_level": 1,
+    "reference_file": "reference\\pair_021_high_reference.png",
+    "search_file": "search\\pair_021_high_search.png",
+    "seeds": {
+      "pair": 8569265013836963014,
+      "reference_sensor": 9194404102624619059,
+      "search_sensor": 2588333908250526919,
+      "geometry": 2003802407438949244
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        319,
+        144,
+        610,
+        435
+      ],
+      "reference_bbox_in_search": [
+        320.4799044807292,
+        143.11928913524315,
+        614.6938537463085,
+        437.3332384008225
+      ],
+      "reference_center_in_search": [
+        467.5868791135189,
+        290.2262637680328
+      ],
+      "rotation_degrees": 1.0054209931888316,
+      "scale": 0.9937599864693596,
+      "translation_xy": [
+        -0.7987539950700828,
+        -0.005956101418165716
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 6.776802188632603,
+      "pattern_collapse_threshold_nm": 6.142204009092065,
+      "reference_dose": 3185.2974974128574,
+      "search_dose": 1144.5946371339596,
+      "search_raster_drift_px": 0.8512125342032208,
+      "search_row_jitter_px": 0.7479121201593553,
+      "linewidth_cd_bias_nm": -2.860619401462807,
+      "corner_rounding_px": 2.3489779968664433,
+      "beam_astigmatism_ratio": 0.8467104593974053,
+      "barrel_pincushion_distortion": -0.005676575351111678,
+      "vignette_strength": 0.13136804196628526,
+      "gamma": 0.8697090627859227,
+      "charging_streaks_per_100_rows": 0.05049091560376166,
+      "charging_streak_intensity": 0.36899398229730207,
+      "speckle_noise_sigma": 0.15295291695160573,
+      "salt_and_pepper_probability": 0.002674863788350051,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.19571561441055538,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_022",
+    "difficulty": "High",
+    "pair_number_within_level": 2,
+    "reference_file": "reference\\pair_022_high_reference.png",
+    "search_file": "search\\pair_022_high_search.png",
+    "seeds": {
+      "pair": 1094118938221089390,
+      "reference_sensor": 2329021130513348005,
+      "search_sensor": 7664389844105192110,
+      "geometry": 8459657324987326341
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        77,
+        532,
+        282,
+        737
+      ],
+      "reference_bbox_in_search": [
+        77.1501531802617,
+        533.2140241143063,
+        283.41049554934386,
+        739.4743664833886
+      ],
+      "reference_center_in_search": [
+        180.28032436480277,
+        636.3441952988475
+      ],
+      "rotation_degrees": 0.21286653361386643,
+      "scale": 1.00243068591178,
+      "translation_xy": [
+        2.0587029508560875,
+        2.708744689920006
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 8.76780073577568,
+      "pattern_collapse_threshold_nm": 5.805750777276203,
+      "reference_dose": 2677.39805333271,
+      "search_dose": 862.9132143435112,
+      "search_raster_drift_px": 1.1870259611690226,
+      "search_row_jitter_px": 0.7925399383308176,
+      "linewidth_cd_bias_nm": -3.574447879148294,
+      "corner_rounding_px": 1.0630755465099708,
+      "beam_astigmatism_ratio": 1.0955587490239451,
+      "barrel_pincushion_distortion": 0.02210093524290209,
+      "vignette_strength": 0.14616052793499568,
+      "gamma": 0.8274775352826729,
+      "charging_streaks_per_100_rows": 0.04487521168199341,
+      "charging_streak_intensity": 0.6234403244076009,
+      "speckle_noise_sigma": 0.0712999434528688,
+      "salt_and_pepper_probability": 0.0034148690504458537,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.27389694133721054,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_023",
+    "difficulty": "High",
+    "pair_number_within_level": 3,
+    "reference_file": "reference\\pair_023_high_reference.png",
+    "search_file": "search\\pair_023_high_search.png",
+    "seeds": {
+      "pair": 7517611085991064663,
+      "reference_sensor": 2073782056753801373,
+      "search_sensor": 1025679432549341575,
+      "geometry": 44292142342776289
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        83,
+        682,
+        379,
+        978
+      ],
+      "reference_bbox_in_search": [
+        78.58093135608206,
+        690.6980687690746,
+        386.9726776862532,
+        999.0898150992457
+      ],
+      "reference_center_in_search": [
+        232.7768045211676,
+        844.8939419341601
+      ],
+      "rotation_degrees": -1.4440634593955735,
+      "scale": 1.016568333186995,
+      "translation_xy": [
+        -2.3282101462084714,
+        2.64623632810076
+      ],
+      "reference_crop_straddles_boundary": true
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 5.81031344991324,
+      "pattern_collapse_threshold_nm": 9.1673269722653,
+      "reference_dose": 3122.229599586137,
+      "search_dose": 974.7922231043458,
+      "search_raster_drift_px": 0.842241813192173,
+      "search_row_jitter_px": 0.49311946017878316,
+      "linewidth_cd_bias_nm": -2.070219924548759,
+      "corner_rounding_px": 1.775827545146056,
+      "beam_astigmatism_ratio": 1.050677727793577,
+      "barrel_pincushion_distortion": 0.015381578868131532,
+      "vignette_strength": 0.18096043271238593,
+      "gamma": 0.8064169956899223,
+      "charging_streaks_per_100_rows": 0.0872123157368135,
+      "charging_streak_intensity": 0.5969743900657811,
+      "speckle_noise_sigma": 0.14561801289711346,
+      "salt_and_pepper_probability": 0.0018486146132765647,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.15634948684430583,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_024",
+    "difficulty": "High",
+    "pair_number_within_level": 4,
+    "reference_file": "reference\\pair_024_high_reference.png",
+    "search_file": "search\\pair_024_high_search.png",
+    "seeds": {
+      "pair": 8270516280169898765,
+      "reference_sensor": 5845341504641477518,
+      "search_sensor": 7072104497926280629,
+      "geometry": 7681118370152469971
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        473,
+        178,
+        693,
+        398
+      ],
+      "reference_bbox_in_search": [
+        464.75725129525733,
+        173.90605851183557,
+        690.306761780883,
+        399.45556899746117
+      ],
+      "reference_center_in_search": [
+        577.5320065380702,
+        286.6808137546484
+      ],
+      "rotation_degrees": -1.0209740193097523,
+      "scale": 1.0074341092225942,
+      "translation_xy": [
+        -2.278775564340876,
+        1.7181987917504076
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 6.416484033450018,
+      "pattern_collapse_threshold_nm": 5.423388533204806,
+      "reference_dose": 3077.488163559784,
+      "search_dose": 891.6927336869826,
+      "search_raster_drift_px": 0.9034283663323285,
+      "search_row_jitter_px": 0.788958733304993,
+      "linewidth_cd_bias_nm": -0.6368295363482357,
+      "corner_rounding_px": 2.3015334488412345,
+      "beam_astigmatism_ratio": 1.0886271169419457,
+      "barrel_pincushion_distortion": -0.00927420263316718,
+      "vignette_strength": 0.17483631288091453,
+      "gamma": 1.1157697550249865,
+      "charging_streaks_per_100_rows": 0.07651454677853986,
+      "charging_streak_intensity": 0.9241137371412089,
+      "speckle_noise_sigma": 0.06623003204024856,
+      "salt_and_pepper_probability": 0.0033220920560570097,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.1542169794671769,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_025",
+    "difficulty": "High",
+    "pair_number_within_level": 5,
+    "reference_file": "reference\\pair_025_high_reference.png",
+    "search_file": "search\\pair_025_high_search.png",
+    "seeds": {
+      "pair": 7724233293365307114,
+      "reference_sensor": 6566269900737194377,
+      "search_sensor": 3732645530780672549,
+      "geometry": 1628992664372782421
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        693,
+        333,
+        928,
+        568
+      ],
+      "reference_bbox_in_search": [
+        687.5201919587633,
+        331.9723654803762,
+        921.6239665394688,
+        566.0761400610816
+      ],
+      "reference_center_in_search": [
+        804.5720792491161,
+        449.0242527707289
+      ],
+      "rotation_degrees": -0.3780863128266767,
+      "scale": 0.9896771378076353,
+      "translation_xy": [
+        -2.3908057650857506,
+        0.04841959891191072
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 6.914385478580602,
+      "pattern_collapse_threshold_nm": 8.195759202977332,
+      "reference_dose": 2565.7252822655996,
+      "search_dose": 946.4868011861511,
+      "search_raster_drift_px": 0.5498032083458443,
+      "search_row_jitter_px": 0.37631657220054526,
+      "linewidth_cd_bias_nm": 0.922163165094755,
+      "corner_rounding_px": 2.2534553448404773,
+      "beam_astigmatism_ratio": 0.8750656034355377,
+      "barrel_pincushion_distortion": 0.001935443667659062,
+      "vignette_strength": 0.15191387346421406,
+      "gamma": 0.9439204293180921,
+      "charging_streaks_per_100_rows": 0.11430227294274159,
+      "charging_streak_intensity": 0.9338142699813086,
+      "speckle_noise_sigma": 0.15395525693659814,
+      "salt_and_pepper_probability": 0.002329035389438399,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.21273009155160666,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_026",
+    "difficulty": "High",
+    "pair_number_within_level": 6,
+    "reference_file": "reference\\pair_026_high_reference.png",
+    "search_file": "search\\pair_026_high_search.png",
+    "seeds": {
+      "pair": 5382168737716476526,
+      "reference_sensor": 2009418354592299404,
+      "search_sensor": 8455912592182233417,
+      "geometry": 5140587852969120752
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        204,
+        142,
+        408,
+        346
+      ],
+      "reference_bbox_in_search": [
+        204.3787935842263,
+        143.40145038713817,
+        408.9356776532816,
+        347.95833445619354
+      ],
+      "reference_center_in_search": [
+        306.65723561875393,
+        245.67989242166584
+      ],
+      "rotation_degrees": 0.2584787554641501,
+      "scale": 0.9982366468153727,
+      "translation_xy": [
+        -0.8365408910188981,
+        2.098155648094103
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 5.257502947099573,
+      "pattern_collapse_threshold_nm": 9.46710102939981,
+      "reference_dose": 3955.1439545989147,
+      "search_dose": 848.9466811878923,
+      "search_raster_drift_px": 0.9739485407890076,
+      "search_row_jitter_px": 0.7714246216179963,
+      "linewidth_cd_bias_nm": -3.6596250862005375,
+      "corner_rounding_px": 1.9027466189241942,
+      "beam_astigmatism_ratio": 1.1105347527599505,
+      "barrel_pincushion_distortion": -0.04854000511202194,
+      "vignette_strength": 0.14839121686084208,
+      "gamma": 1.2586699526181802,
+      "charging_streaks_per_100_rows": 0.043369254683030954,
+      "charging_streak_intensity": 0.6677107163981881,
+      "speckle_noise_sigma": 0.06990792761211242,
+      "salt_and_pepper_probability": 0.0044132957489198075,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.22761366780639958,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_027",
+    "difficulty": "High",
+    "pair_number_within_level": 7,
+    "reference_file": "reference\\pair_027_high_reference.png",
+    "search_file": "search\\pair_027_high_search.png",
+    "seeds": {
+      "pair": 7395504923717720631,
+      "reference_sensor": 2334010699427439124,
+      "search_sensor": 6488892719344839496,
+      "geometry": 62791724378705188
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        690,
+        567,
+        945,
+        822
+      ],
+      "reference_bbox_in_search": [
+        684.1850339504003,
+        568.4007530795868,
+        944.0009541201614,
+        828.216673249348
+      ],
+      "reference_center_in_search": [
+        814.0929940352809,
+        698.3087131644675
+      ],
+      "rotation_degrees": 1.2328014671791658,
+      "scale": 0.9976526070526545,
+      "translation_xy": [
+        1.5984343503648724,
+        -2.514155858081173
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 8.732738636238082,
+      "pattern_collapse_threshold_nm": 8.480622087564708,
+      "reference_dose": 3931.9488610974486,
+      "search_dose": 951.15932724922,
+      "search_raster_drift_px": 1.2457059308915839,
+      "search_row_jitter_px": 0.667482486190206,
+      "linewidth_cd_bias_nm": -3.7495913337587936,
+      "corner_rounding_px": 1.980740079934624,
+      "beam_astigmatism_ratio": 1.1298041681412374,
+      "barrel_pincushion_distortion": 0.004233991495559419,
+      "vignette_strength": 0.1890485252863543,
+      "gamma": 0.8350415819012318,
+      "charging_streaks_per_100_rows": 0.03255245854475332,
+      "charging_streak_intensity": 0.6894998430808845,
+      "speckle_noise_sigma": 0.08925907401882856,
+      "salt_and_pepper_probability": 0.003631842226320704,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.19531366589132998,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_028",
+    "difficulty": "High",
+    "pair_number_within_level": 8,
+    "reference_file": "reference\\pair_028_high_reference.png",
+    "search_file": "search\\pair_028_high_search.png",
+    "seeds": {
+      "pair": 1653313289617561045,
+      "reference_sensor": 7549156493400761330,
+      "search_sensor": 9108068382633294913,
+      "geometry": 6328160062896096160
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        103,
+        151,
+        396,
+        444
+      ],
+      "reference_bbox_in_search": [
+        99.39915606215908,
+        148.72945068054443,
+        396.48930851687413,
+        445.8196031352595
+      ],
+      "reference_center_in_search": [
+        247.9442322895166,
+        297.274526907902
+      ],
+      "rotation_degrees": -0.15029545074163675,
+      "scale": 1.011310228207127,
+      "translation_xy": [
+        1.8067883014752493,
+        1.3952862095137277
+      ],
+      "reference_crop_straddles_boundary": true
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 9.660633191657316,
+      "pattern_collapse_threshold_nm": 5.182085913676001,
+      "reference_dose": 2679.49074916923,
+      "search_dose": 1229.2198366137281,
+      "search_raster_drift_px": 0.8484133612843133,
+      "search_row_jitter_px": 0.6738628502440012,
+      "linewidth_cd_bias_nm": 0.25359015974430754,
+      "corner_rounding_px": 2.099952073507528,
+      "beam_astigmatism_ratio": 0.9604460658175471,
+      "barrel_pincushion_distortion": -0.0315133056285015,
+      "vignette_strength": 0.19312416818172162,
+      "gamma": 0.827423315643709,
+      "charging_streaks_per_100_rows": 0.06299526755594131,
+      "charging_streak_intensity": 0.44780796473527995,
+      "speckle_noise_sigma": 0.13801374596559557,
+      "salt_and_pepper_probability": 0.00644339832030699,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.21742109577710883,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_029",
+    "difficulty": "High",
+    "pair_number_within_level": 9,
+    "reference_file": "reference\\pair_029_high_reference.png",
+    "search_file": "search\\pair_029_high_search.png",
+    "seeds": {
+      "pair": 9183868127579819455,
+      "reference_sensor": 7643312833429556318,
+      "search_sensor": 2007182201746079720,
+      "geometry": 5663751271560888432
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        219,
+        597,
+        435,
+        813
+      ],
+      "reference_bbox_in_search": [
+        220.02398488297575,
+        595.8583511441586,
+        439.9791706521249,
+        815.8135369133079
+      ],
+      "reference_center_in_search": [
+        330.0015777675503,
+        705.8359440287333
+      ],
+      "rotation_degrees": -0.7301161762776059,
+      "scale": 1.0055790108791989,
+      "translation_xy": [
+        1.3166630281250926,
+        -2.504124412725549
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 4.713590469008334,
+      "pattern_collapse_threshold_nm": 5.285882546123287,
+      "reference_dose": 3535.8540605693415,
+      "search_dose": 866.500285231806,
+      "search_raster_drift_px": 1.390924037328631,
+      "search_row_jitter_px": 0.36298434131668855,
+      "linewidth_cd_bias_nm": 2.679179080183167,
+      "corner_rounding_px": 1.0334160307317222,
+      "beam_astigmatism_ratio": 1.0887585868190095,
+      "barrel_pincushion_distortion": 0.01963968718066797,
+      "vignette_strength": 0.08860565150203677,
+      "gamma": 1.2523356725958992,
+      "charging_streaks_per_100_rows": 0.10250165861098351,
+      "charging_streak_intensity": 0.7348844443976926,
+      "speckle_noise_sigma": 0.12675134393638288,
+      "salt_and_pepper_probability": 0.002820352613432763,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.27135449393557176,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  },
+  {
+    "pair_id": "pair_030",
+    "difficulty": "High",
+    "pair_number_within_level": 10,
+    "reference_file": "reference\\pair_030_high_reference.png",
+    "search_file": "search\\pair_030_high_search.png",
+    "seeds": {
+      "pair": 8751530097132026859,
+      "reference_sensor": 1784975400201941677,
+      "search_sensor": 1912683677162168327,
+      "geometry": 5117666414861044286
+    },
+    "ground_truth": {
+      "reference_bbox_in_base": [
+        789,
+        649,
+        982,
+        842
+      ],
+      "reference_bbox_in_search": [
+        789.9953795609947,
+        647.4922990997809,
+        982.7694942462483,
+        840.2664137850345
+      ],
+      "reference_center_in_search": [
+        886.3824369036215,
+        743.8793564424077
+      ],
+      "rotation_degrees": -0.12832975059152885,
+      "scale": 0.996599950081273,
+      "translation_xy": [
+        1.6467098571320262,
+        0.07799721643676794
+      ],
+      "reference_crop_straddles_boundary": false
+    },
+    "sampled_parameters": {
+      "overall_noise_strength": 0.09,
+      "beam_spot_size_nm": 7.772544037292477,
+      "pattern_collapse_threshold_nm": 6.074336411291528,
+      "reference_dose": 2530.7242148939645,
+      "search_dose": 768.3583512109723,
+      "search_raster_drift_px": 0.950263794789099,
+      "search_row_jitter_px": 0.7221444055518126,
+      "linewidth_cd_bias_nm": 2.8325256871020636,
+      "corner_rounding_px": 1.7004338263226373,
+      "beam_astigmatism_ratio": 1.139032994825911,
+      "barrel_pincushion_distortion": 0.0014898363636773534,
+      "vignette_strength": 0.16664043729996997,
+      "gamma": 1.2732713885040352,
+      "charging_streaks_per_100_rows": 0.05545669990225385,
+      "charging_streak_intensity": 0.8723256706074329,
+      "speckle_noise_sigma": 0.07271019929087334,
+      "salt_and_pepper_probability": 0.007125766197036026,
+      "p_reference_crop_straddles_boundary": 0.15,
+      "array_block_mat_size_nm": 3000.0,
+      "separator_strip_width_nm": 600.0,
+      "heavy_drift": 0.17193420227652798,
+      "level": 3,
+      "difficulty": "High"
+    },
+    "target_overall_noise_strength": 0.09
+  }
+]
